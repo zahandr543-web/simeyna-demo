@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сімейна пекарня, демо-концепт</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Rubik:wght@500;700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: their brand world — warm flour-cream ground, near-black lettering, yellow brush-stroke highlights */
+:root{
+  --cream:#f7eedd; --paper:#fffaf1; --ink:#2b1f16; --muted:#6e5d4f;
+  --yellow:#f4b81c; --yellow-soft:#fbe39a; --line:#eadcc3;
+  --display:"Rubik","Arial Black",sans-serif; --script:"Caveat","Comic Sans MS",cursive; --body:"Manrope","Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.mark{background:linear-gradient(transparent 38%,var(--yellow) 38%,var(--yellow) 88%,transparent 88%);padding:0 .15em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.demo{background:var(--ink);color:var(--yellow-soft);font-size:14px;padding:8px 0;text-align:center}
+.demo b{color:#fff}
+</style>
+<div class="demo" role="note"><div class="wrap"><b>Демо-концепт</b> для «Сімейної пекарні». Це не офіційний сайт закладу: структура й тексти умовні.</div></div>
+
+<style>
+.top{border-bottom:1px solid var(--line);background:var(--paper)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:34px;height:34px}
+.brand .b1{font-family:var(--script);font-size:30px;font-weight:700;line-height:1}
+.brand .b2{display:block;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+.top nav{display:flex;gap:22px;flex-wrap:wrap}
+.top nav a{text-decoration:none;font-weight:700;font-size:15px;padding:2px 0;border-bottom:3px solid transparent}
+.top nav a:hover{border-bottom-color:var(--yellow)}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" id="top">
+      <svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#2b1f16" stroke-width="2.2" stroke-linecap="round">
+        <path d="M6 34 C 14 24, 22 16, 34 6"/>
+        <path d="M14 26 c-4 -1 -6 -4 -6 -8 c4 0 7 3 6 8z" fill="#2b1f16"/>
+        <path d="M19 21 c-4 -1 -6 -4 -6 -8 c4 0 7 3 6 8z" fill="#2b1f16"/>
+        <path d="M24 16 c-4 -1 -6 -4 -6 -8 c4 0 7 3 6 8z" fill="#2b1f16"/>
+        <path d="M17 27 c1 4 4 6 8 6 c0 -4 -3 -7 -8 -6z" fill="#2b1f16"/>
+        <path d="M22 22 c1 4 4 6 8 6 c0 -4 -3 -7 -8 -6z" fill="#2b1f16"/>
+      </svg>
+      <span><span class="b1">Сімейна</span><span class="b2">пекарня</span></span>
+    </a>
+    <nav aria-label="Розділи сторінки">
+      <a href="#lokatsii">Локації</a>
+      <a href="#svitlo">Без перебоїв</a>
+      <a href="#robota">Робота</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{padding:60px 0 48px}
+.hero .wrap{display:grid;gap:20px;max-width:820px}
+.hero .script{font-family:var(--script);font-size:30px;font-weight:700;color:var(--muted)}
+.hero h1{font-size:clamp(40px,8vw,74px);font-weight:800;text-transform:uppercase;letter-spacing:.01em}
+.hero p{margin:0;font-size:19px;color:var(--muted);max-width:54ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+.btn{display:inline-block;padding:14px 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid var(--ink)}
+.btn.primary{background:var(--ink);color:var(--yellow-soft)}
+.btn.ghost{background:transparent}
+.btn:hover{background:var(--yellow);color:var(--ink)}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:10px}
+.fact b{display:block;font-family:var(--display);font-size:34px;font-weight:800;line-height:1}
+.fact span{font-size:14px;color:var(--muted)}
+</style>
+<section class="hero">
+  <div class="wrap">
+    <span class="script">Чекаємо вас щодня поруч із домом</span>
+    <h1>Сімейна <span class="mark">пекарня</span></h1>
+    <p>Пекарні у Львові та Шептицькому. Обирайте найближчу, заходьте по хліб і випічку, а якщо шукаєте роботу, приєднуйтеся до нашої команди.</p>
+    <div class="btns">
+      <a class="btn primary" href="#lokatsii">Знайти найближчу пекарню</a>
+      <a class="btn ghost" href="#robota">Вакансії</a>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>5</b><span>пекарень</span></div>
+      <div class="fact"><b>2</b><span>міста</span></div>
+      <div class="fact"><b>⚡</b><span>генератори в кожному закладі</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.power{background:var(--yellow)}
+.power .wrap{display:flex;gap:20px;align-items:center;flex-wrap:wrap;padding-top:26px;padding-bottom:26px}
+.power .icon{flex:0 0 56px;height:56px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+.power .icon svg{width:28px;height:28px;fill:var(--yellow)}
+.power h2{font-size:clamp(24px,4vw,34px);font-weight:800;text-transform:uppercase}
+.power p{margin:4px 0 0;font-weight:500}
+.power .txt{flex:1 1 300px;min-width:0}
+</style>
+<section class="power" id="svitlo">
+  <div class="wrap">
+    <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+    <div class="txt">
+      <h2>Працюємо без перебоїв</h2>
+      <p>У наших закладах є генератори, тож чекаємо на вас навіть під час відключень світла.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec{padding:56px 0}
+.sec h2.t{font-size:clamp(30px,5vw,44px);font-weight:800;text-transform:uppercase}
+.sec .lead{margin:10px 0 28px;color:var(--muted);max-width:60ch}
+.city{font-family:var(--script);font-size:32px;font-weight:700;margin:26px 0 12px}
+.loc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.loc{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px}
+.loc h3{font-size:19px;font-weight:700}
+.loc .pin{display:flex;gap:8px;align-items:flex-start;color:var(--muted);font-size:14px}
+.loc a{margin-top:auto;font-weight:700;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:4px}
+.hint{margin-top:18px;font-size:14px;color:var(--muted)}
+</style>
+<section class="sec" id="lokatsii">
+  <div class="wrap">
+    <h2 class="t">Локації</h2>
+    <p class="lead">Натисніть «Маршрут», і карта прокладе шлях до обраної пекарні.</p>
+
+    <div class="city">м. Львів</div>
+    <div class="loc-grid">
+      <article class="loc"><h3>вул. Шота Руставелі, 6</h3><a href="https://www.google.com/maps/search/?api=1&amp;query=Сімейна+пекарня+вул.+Шота+Руставелі+6+Львів">Маршрут</a></article>
+      <article class="loc"><h3>вул. Патона, 9</h3><a href="https://www.google.com/maps/search/?api=1&amp;query=Сімейна+пекарня+вул.+Патона+9+Львів">Маршрут</a></article>
+      <article class="loc"><h3>вул. Джорджа Вашингтона, 11</h3><a href="https://www.google.com/maps/search/?api=1&amp;query=Сімейна+пекарня+вул.+Джорджа+Вашингтона+11+Львів">Маршрут</a></article>
+      <article class="loc"><h3>вул. Сихівська, 7</h3><a href="https://www.google.com/maps/search/?api=1&amp;query=Сімейна+пекарня+вул.+Сихівська+7+Львів">Маршрут</a></article>
+    </div>
+
+    <div class="city">м. Шептицький</div>
+    <div class="loc-grid">
+      <article class="loc"><h3>вул. Сокальська, 3Б</h3><a href="https://www.google.com/maps/search/?api=1&amp;query=Сімейна+пекарня+вул.+Сокальська+3Б+Шептицький">Маршрут</a></article>
+    </div>
+    <p class="hint">Приклад: години роботи кожної пекарні додамо, коли ви їх підтвердите.</p>
+  </div>
+</section>
+
+<style>
+.assort{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ph-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.ph{border:2px dashed var(--line);border-radius:14px;min-height:150px;display:grid;place-items:center;text-align:center;padding:16px;color:var(--muted);font-size:15px;background:var(--cream)}
+.ph b{display:block;font-family:var(--script);font-size:26px;color:var(--ink)}
+</style>
+<section class="sec assort" id="asortyment">
+  <div class="wrap">
+    <h2 class="t">Асортимент</h2>
+    <p class="lead">Місце для фото вашого хліба й випічки з цінами. Їх легко оновлювати, коли з'являються новинки.</p>
+    <div class="ph-grid">
+      <div class="ph"><span><b>Хліб</b>тут буде ваше фото</span></div>
+      <div class="ph"><span><b>Випічка</b>тут буде ваше фото</span></div>
+      <div class="ph"><span><b>Солодке</b>тут буде ваше фото</span></div>
+      <div class="ph"><span><b>Кава з собою</b>тут буде ваше фото</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.jobs .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px;align-items:start}
+.perks{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:22px}
+.perk{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:4px}
+.perk b{font-family:var(--display);font-size:18px}
+.perk span{font-size:15px;color:var(--muted)}
+.taxes{margin-top:16px;display:inline-block;font-family:var(--script);font-size:28px;font-weight:700}
+form.apply{background:var(--paper);border:2px solid var(--ink);border-radius:16px;padding:24px;display:grid;gap:14px}
+form.apply h3{font-size:24px;font-weight:800;text-transform:uppercase}
+.field{display:grid;gap:6px}
+.field label{font-weight:700;font-size:15px}
+.field input,.field select{font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.field input:focus,.field select:focus{border-color:var(--ink);outline:none}
+form.apply button{font:inherit;font-weight:700;padding:14px;border-radius:999px;border:2px solid var(--ink);background:var(--yellow);color:var(--ink);cursor:pointer}
+form.apply button:hover{background:var(--ink);color:var(--yellow-soft)}
+.msg{font-size:14px;color:var(--muted);min-height:1.5em;margin:0}
+</style>
+<section class="sec jobs" id="robota">
+  <div class="wrap">
+    <div>
+      <h2 class="t">Шукаємо <span class="mark">саме тебе</span></h2>
+      <p class="lead" style="margin-bottom:0">Приєднуйся до команди «Сімейної пекарні».</p>
+      <div class="perks">
+        <div class="perk"><b>Графік 2/2 – 3/3</b><span>Зручний змінний графік</span></div>
+        <div class="perk"><b>Ставка + % та KPI</b><span>Зарплата росте разом з результатом</span></div>
+        <div class="perk"><b>Офіційне працевлаштування</b><span>Усе за законом</span></div>
+        <div class="perk"><b>Команда професіоналів</b><span>Навчимо й підтримаємо</span></div>
+      </div>
+      <span class="taxes"><span class="mark">Податки сплачуємо за тебе ми!</span></span>
+    </div>
+
+    <form class="apply" id="applyForm" novalidate>
+      <h3>Залишити заявку</h3>
+      <div class="field"><label for="f-name">Ім'я</label><input id="f-name" name="name" autocomplete="name" placeholder="Наприклад, Олена"></div>
+      <div class="field"><label for="f-phone">Телефон</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+380"></div>
+      <div class="field"><label for="f-loc">Бажана пекарня</label>
+        <select id="f-loc" name="loc">
+          <option>Львів, вул. Шота Руставелі, 6</option>
+          <option>Львів, вул. Патона, 9</option>
+          <option>Львів, вул. Джорджа Вашингтона, 11</option>
+          <option>Львів, вул. Сихівська, 7</option>
+          <option>Шептицький, вул. Сокальська, 3Б</option>
+        </select>
+      </div>
+      <button type="submit">Надіслати заявку</button>
+      <p class="msg" id="f-msg" role="status">Це демо: заявка нікуди не надсилається. На справжньому сайті вона приходитиме вам у Telegram або на пошту.</p>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{background:var(--ink);color:rgba(255,250,241,.75);padding:30px 0 42px;font-size:14px}
+footer .f1{font-family:var(--script);font-size:28px;color:var(--yellow-soft);display:block}
+</style>
+<footer>
+  <div class="wrap">
+    <span class="f1">Сімейна пекарня</span>
+    Демо-концепт сторінки для «Сімейної пекарні». Не є офіційним сайтом закладу. Тексти, фото й розташування блоків можна змінити за вашим бажанням.
+  </div>
+</footer>
+
+<script>
+(function(){
+  var f=document.getElementById('applyForm'), m=document.getElementById('f-msg');
+  if(!f) return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=document.getElementById('f-name').value.trim(), p=document.getElementById('f-phone').value.trim();
+    if(!n||!p){ m.textContent='Вкажіть, будь ласка, ім\'я та телефон.'; return; }
+    m.textContent='Дякуємо, '+n+'! Це демо, тож заявка нікуди не надіслана. На справжньому сайті ви отримаєте її миттєво.';
+  });
+})();
+</script>
+</body>
+</html>
