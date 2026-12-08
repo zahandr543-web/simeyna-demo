@@ -55,10 +55,11 @@ a{color:inherit}
         <path d="M17 27 c1 4 4 6 8 6 c0 -4 -3 -7 -8 -6z" fill="#2b1f16"/>
         <path d="M22 22 c1 4 4 6 8 6 c0 -4 -3 -7 -8 -6z" fill="#2b1f16"/>
       </svg>
-      <span><span class="b1">Сімейна</span><span class="b2">пекарня</span></span>
+      <span><span class="b1">Сімейна</span> <span class="b2">пекарня</span></span>
     </a>
     <nav aria-label="Розділи сторінки">
       <a href="#lokatsii">Локації</a>
+      <a href="#asortyment">Асортимент</a>
       <a href="#svitlo">Без перебоїв</a>
       <a href="#robota">Робота</a>
     </nav>
@@ -124,9 +125,8 @@ a{color:inherit}
 .loc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
 .loc{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px}
 .loc h3{font-size:19px;font-weight:700}
-.loc .pin{display:flex;gap:8px;align-items:flex-start;color:var(--muted);font-size:14px}
+.loc .pin{display:flex;gap:8px;align-items:flex-start;color:var(--muted);font-size:14px;margin:0}
 .loc a{margin-top:auto;font-weight:700;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:4px}
-.hint{margin-top:18px;font-size:14px;color:var(--muted)}
 </style>
 <section class="sec" id="lokatsii">
   <div class="wrap">
@@ -135,7 +135,7 @@ a{color:inherit}
 
     <div class="city">м. Львів</div>
     <div class="loc-grid">
-      <article class="loc"><h3>вул. Шота Руставелі, 6</h3><a href="https://www.google.com/maps/search/?api=1&amp;query=Сімейна+пекарня+вул.+Шота+Руставелі+6+Львів">Маршрут</a></article>
+      <article class="loc"><h3>вул. Шота Руставелі, 6</h3><p class="pin">Щодня 07:00–21:00</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Сімейна+пекарня+вул.+Шота+Руставелі+6+Львів">Маршрут</a></article>
       <article class="loc"><h3>вул. Патона, 9</h3><a href="https://www.google.com/maps/search/?api=1&amp;query=Сімейна+пекарня+вул.+Патона+9+Львів">Маршрут</a></article>
       <article class="loc"><h3>вул. Джорджа Вашингтона, 11</h3><a href="https://www.google.com/maps/search/?api=1&amp;query=Сімейна+пекарня+вул.+Джорджа+Вашингтона+11+Львів">Маршрут</a></article>
       <article class="loc"><h3>вул. Сихівська, 7</h3><a href="https://www.google.com/maps/search/?api=1&amp;query=Сімейна+пекарня+вул.+Сихівська+7+Львів">Маршрут</a></article>
@@ -145,25 +145,26 @@ a{color:inherit}
     <div class="loc-grid">
       <article class="loc"><h3>вул. Сокальська, 3Б</h3><a href="https://www.google.com/maps/search/?api=1&amp;query=Сімейна+пекарня+вул.+Сокальська+3Б+Шептицький">Маршрут</a></article>
     </div>
-    <p class="hint">Приклад: години роботи кожної пекарні додамо, коли ви їх підтвердите.</p>
   </div>
 </section>
 
 <style>
 .assort{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.ph-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.ph{border:2px dashed var(--line);border-radius:14px;min-height:150px;display:grid;place-items:center;text-align:center;padding:16px;color:var(--muted);font-size:15px;background:var(--cream)}
-.ph b{display:block;font-family:var(--script);font-size:26px;color:var(--ink)}
+.as-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.as{border:1px solid var(--line);border-radius:14px;padding:22px 18px;background:var(--cream);display:grid;gap:6px;align-content:start}
+.as .ic{width:52px;height:52px;border-radius:50%;background:var(--yellow);display:grid;place-items:center;font-size:26px;line-height:1}
+.as b{font-family:var(--script);font-size:30px;line-height:1.1}
+.as span{color:var(--muted);font-size:15px}
 </style>
 <section class="sec assort" id="asortyment">
   <div class="wrap">
     <h2 class="t">Асортимент</h2>
-    <p class="lead">Місце для фото вашого хліба й випічки з цінами. Їх легко оновлювати, коли з'являються новинки.</p>
-    <div class="ph-grid">
-      <div class="ph"><span><b>Хліб</b>тут буде ваше фото</span></div>
-      <div class="ph"><span><b>Випічка</b>тут буде ваше фото</span></div>
-      <div class="ph"><span><b>Солодке</b>тут буде ваше фото</span></div>
-      <div class="ph"><span><b>Кава з собою</b>тут буде ваше фото</span></div>
+    <p class="lead">Щодня свіжий хліб, випічка й солодке, а до них кава з собою.</p>
+    <div class="as-grid">
+      <div class="as"><div class="ic" aria-hidden="true">🍞</div><b>Хліб</b><span>Свіжий щодня, з самого ранку</span></div>
+      <div class="as"><div class="ic" aria-hidden="true">🥐</div><b>Випічка</b><span>Солодка й солона, до кави чи в дорогу</span></div>
+      <div class="as"><div class="ic" aria-hidden="true">🍰</div><b>Солодке</b><span>Тістечка й десерти до чаю</span></div>
+      <div class="as"><div class="ic" aria-hidden="true">☕</div><b>Кава з собою</b><span>Беріть разом із випічкою</span></div>
     </div>
   </div>
 </section>
@@ -196,7 +197,7 @@ form.apply button:hover{background:var(--ink);color:var(--yellow-soft)}
         <div class="perk"><b>Офіційне працевлаштування</b><span>Усе за законом</span></div>
         <div class="perk"><b>Команда професіоналів</b><span>Навчимо й підтримаємо</span></div>
       </div>
-      <span class="taxes"><span class="mark">Податки сплачуємо за тебе ми!</span></span>
+      <span class="taxes"><span class="mark">Податки за тебе сплачуємо ми!</span></span>
     </div>
 
     <form class="apply" id="applyForm" novalidate>
